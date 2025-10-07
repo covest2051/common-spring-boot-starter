@@ -1,0 +1,7 @@
+common:
+  starter:
+    enable-cache-aspect: true
+    enable-log-datasource-aspect: true
+    enable-kafka: true
+    kafka-topic: SERVICE_LOGS
+    cache-lifetime-duration: 1000000
